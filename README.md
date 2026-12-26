@@ -1,4 +1,5 @@
 # Club Organizer
+[screen-capture .webm](https://github.com/user-attachments/assets/3df603d0-4f01-4235-bd40-6d806d273d06)
 
 Runs tennis tournaments and leagues: round robins, knockouts and ladders. It makes the draw from member ratings, places every match on a court at a time the players are free, and moves matches when it rains, a court closes, a player is injured or someone does not turn up. Each player affected gets a message in English or Urdu.
 
