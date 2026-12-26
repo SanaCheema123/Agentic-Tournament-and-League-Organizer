@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Club Organizer</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='5' width='26' height='24' rx='3' fill='%230e7c66'/%3E%3Cpath d='M3 12h26M10 3v5M22 3v5' stroke='%23fff' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/web/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#today" id="club">Club Organizer</a>
+  <nav aria-label="Sections">
+    <a href="#today">Today</a><a href="#events">Events</a><a href="#assistant">Assistant</a>
+    <a href="#changes">Changes <span class="count" id="pending" hidden></span></a>
+    <a href="#outbox">Messages <span class="count" id="outbox" hidden></span></a>
+    <a href="#players">Players</a><a href="#settings">Settings</a>
+  </nav>
+</header>
+<main id="view" tabindex="-1"></main>
+<div id="toast" role="status" hidden></div>
+<script src="/web/app.js"></script>
+</body>
+</html>
